@@ -1,6 +1,6 @@
-# Typeform Discount Code (December 2026)
+# Typeform Discount Code (January 2027)
 
-**Updated 30 December 2026: there is no Typeform discount code that works for everyone. The current Typeform referral link is https://typeform.partnerlinks.io/xtrmoizp1321.**
+**Updated 1 January 2027: there is no Typeform discount code that works for everyone. The current Typeform referral link is https://typeform.partnerlinks.io/xtrmoizp1321.**
 
 The link opens Typeform's normal sign-up with its free plan. It adds no discount. The coupons that really lower the price come from Typeform itself, and this page lists all of them, with what each one is worth and how to ask.
 
@@ -27,7 +27,7 @@ Official pages: [students, educators and NGOs](https://help.typeform.com/hc/en-u
 | Plus | $79 | $672 a year ($56 a month) | 1,000 | 3 |
 | Business | $129 | $1,092 a year ($91 a month) | 10,000 | 5 |
 
-Last checked: 30 December 2026, on [typeform.com/pricing](https://www.typeform.com/pricing).
+Last checked: 1 January 2027, on [typeform.com/pricing](https://www.typeform.com/pricing).
 
 Plus costs twice as much as Basic and holds ten times as many responses. If you expect more than 100 answers in a normal month, Basic is the wrong plan at any discount.
 
